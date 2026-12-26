@@ -2,9 +2,9 @@
 
 # Orders — operations
 
-Accessor: `client.orders` · Source: `paypal_sdk/apis/orders.py` · 8 operations
+Accessor: `client.orders` · Source: `pay_pal_server_sdk/apis/orders.py` · 8 operations
 
-Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omit what its invariants table covers and are otherwise self-contained, so chunk at block level. Signatures are the sync parsed spelling; the async and raw spellings take the same parameters (see sdk-map.md). **Type sources** names the module declaring each type an operation mentions, so resolving a body, return or error payload is a lookup rather than a search; the runtime types `RawError` and `ApiResult` are excluded.
+Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omit what its invariants table covers and are otherwise self-contained, so chunk at block level. Signatures are the sync parsed spelling; the async and raw spellings take the same parameter names, the async ones typing `request_options` as `AsyncRequestOptionsOrDict` (see sdk-map.md). **Type sources** names the module declaring each type an operation mentions, so resolving a body, return or error payload is a lookup rather than a search; the runtime types `RawError` and `ApiResult` are excluded.
 
 ### client.orders.authorize_order
 
@@ -20,11 +20,11 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `OrderAuthorizeRequest` | `paypal_sdk/models/order_authorize_request.py` |
-| `OrderAuthorizeRequestDict` | `paypal_sdk/models/order_authorize_request.py` |
-| `OrderAuthorizeResponse` | `paypal_sdk/models/order_authorize_response.py` |
-| `AuthorizeOrderErrorBody` | `paypal_sdk/errors/authorize_order_error.py` |
-| `Error` | `paypal_sdk/models/error.py` |
+| `OrderAuthorizeRequest` | `pay_pal_server_sdk/models/order_authorize_request.py` |
+| `OrderAuthorizeRequestDict` | `pay_pal_server_sdk/models/order_authorize_request.py` |
+| `OrderAuthorizeResponse` | `pay_pal_server_sdk/models/order_authorize_response.py` |
+| `AuthorizeOrderErrorBody` | `pay_pal_server_sdk/errors/authorize_order_error.py` |
+| `Error` | `pay_pal_server_sdk/models/error.py` |
 
 ### client.orders.capture_order
 
@@ -40,11 +40,11 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `OrderCaptureRequest` | `paypal_sdk/models/order_capture_request.py` |
-| `OrderCaptureRequestDict` | `paypal_sdk/models/order_capture_request.py` |
-| `Order` | `paypal_sdk/models/order.py` |
-| `CaptureOrderErrorBody` | `paypal_sdk/errors/capture_order_error.py` |
-| `Error` | `paypal_sdk/models/error.py` |
+| `OrderCaptureRequest` | `pay_pal_server_sdk/models/order_capture_request.py` |
+| `OrderCaptureRequestDict` | `pay_pal_server_sdk/models/order_capture_request.py` |
+| `Order` | `pay_pal_server_sdk/models/order.py` |
+| `CaptureOrderErrorBody` | `pay_pal_server_sdk/errors/capture_order_error.py` |
+| `Error` | `pay_pal_server_sdk/models/error.py` |
 
 ### client.orders.confirm_order
 
@@ -60,11 +60,11 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `ConfirmOrderRequest` | `paypal_sdk/models/confirm_order_request.py` |
-| `ConfirmOrderRequestDict` | `paypal_sdk/models/confirm_order_request.py` |
-| `Order` | `paypal_sdk/models/order.py` |
-| `ConfirmOrderErrorBody` | `paypal_sdk/errors/confirm_order_error.py` |
-| `Error` | `paypal_sdk/models/error.py` |
+| `ConfirmOrderRequest` | `pay_pal_server_sdk/models/confirm_order_request.py` |
+| `ConfirmOrderRequestDict` | `pay_pal_server_sdk/models/confirm_order_request.py` |
+| `Order` | `pay_pal_server_sdk/models/order.py` |
+| `ConfirmOrderErrorBody` | `pay_pal_server_sdk/errors/confirm_order_error.py` |
+| `Error` | `pay_pal_server_sdk/models/error.py` |
 
 ### client.orders.create_order
 
@@ -80,11 +80,11 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `OrderRequest` | `paypal_sdk/models/order_request.py` |
-| `OrderRequestDict` | `paypal_sdk/models/order_request.py` |
-| `Order` | `paypal_sdk/models/order.py` |
-| `CreateOrderErrorBody` | `paypal_sdk/errors/create_order_error.py` |
-| `Error` | `paypal_sdk/models/error.py` |
+| `OrderRequest` | `pay_pal_server_sdk/models/order_request.py` |
+| `OrderRequestDict` | `pay_pal_server_sdk/models/order_request.py` |
+| `Order` | `pay_pal_server_sdk/models/order.py` |
+| `CreateOrderErrorBody` | `pay_pal_server_sdk/errors/create_order_error.py` |
+| `Error` | `pay_pal_server_sdk/models/error.py` |
 
 ### client.orders.create_order_tracking
 
@@ -100,11 +100,11 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `OrderTrackerRequest` | `paypal_sdk/models/order_tracker_request.py` |
-| `OrderTrackerRequestDict` | `paypal_sdk/models/order_tracker_request.py` |
-| `Order` | `paypal_sdk/models/order.py` |
-| `CreateOrderTrackingErrorBody` | `paypal_sdk/errors/create_order_tracking_error.py` |
-| `Error` | `paypal_sdk/models/error.py` |
+| `OrderTrackerRequest` | `pay_pal_server_sdk/models/order_tracker_request.py` |
+| `OrderTrackerRequestDict` | `pay_pal_server_sdk/models/order_tracker_request.py` |
+| `Order` | `pay_pal_server_sdk/models/order.py` |
+| `CreateOrderTrackingErrorBody` | `pay_pal_server_sdk/errors/create_order_tracking_error.py` |
+| `Error` | `pay_pal_server_sdk/models/error.py` |
 
 ### client.orders.get_order
 
@@ -120,9 +120,9 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `Order` | `paypal_sdk/models/order.py` |
-| `GetOrderErrorBody` | `paypal_sdk/errors/get_order_error.py` |
-| `Error` | `paypal_sdk/models/error.py` |
+| `Order` | `pay_pal_server_sdk/models/order.py` |
+| `GetOrderErrorBody` | `pay_pal_server_sdk/errors/get_order_error.py` |
+| `Error` | `pay_pal_server_sdk/models/error.py` |
 
 ### client.orders.patch_order
 
@@ -138,10 +138,10 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `Patch` | `paypal_sdk/models/patch.py` |
-| `PatchDict` | `paypal_sdk/models/patch.py` |
-| `PatchOrderErrorBody` | `paypal_sdk/errors/patch_order_error.py` |
-| `Error` | `paypal_sdk/models/error.py` |
+| `Patch` | `pay_pal_server_sdk/models/patch.py` |
+| `PatchDict` | `pay_pal_server_sdk/models/patch.py` |
+| `PatchOrderErrorBody` | `pay_pal_server_sdk/errors/patch_order_error.py` |
+| `Error` | `pay_pal_server_sdk/models/error.py` |
 
 ### client.orders.update_order_tracking
 
@@ -157,8 +157,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `Patch` | `paypal_sdk/models/patch.py` |
-| `PatchDict` | `paypal_sdk/models/patch.py` |
-| `UpdateOrderTrackingErrorBody` | `paypal_sdk/errors/update_order_tracking_error.py` |
-| `Error` | `paypal_sdk/models/error.py` |
+| `Patch` | `pay_pal_server_sdk/models/patch.py` |
+| `PatchDict` | `pay_pal_server_sdk/models/patch.py` |
+| `UpdateOrderTrackingErrorBody` | `pay_pal_server_sdk/errors/update_order_tracking_error.py` |
+| `Error` | `pay_pal_server_sdk/models/error.py` |
 
